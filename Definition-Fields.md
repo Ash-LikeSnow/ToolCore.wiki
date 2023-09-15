@@ -28,7 +28,8 @@ Valid values:
 
 ***
 ### `Emitter`
-(Optional) The name of the dummy to centre the tool volume on, if applicable. (If this is a subpart, include the "subpart_" in the name.)  
+(Optional) The name of the dummy to centre the tool volume on, if applicable.  
+(If this is a subpart, include the "subpart_" in the name.)  
 
 ***
 ### `Offset`
@@ -36,9 +37,17 @@ Valid values:
 
 ***
 ### `HalfExtent`
-Required only for `Cuboid` shape: the dimensions of the cuboid volume.
+Required only for `Cuboid` shape: the dimensions of the volume.
 
 ***
 ### `Radius`
+Required only for `Sphere` and `Cylinder` Shape: the radius of the volume.
 
+***
+### `Length`
+Required for `Cylinder`, `Line`, and `Ray` shapes, or when using the `Hit` setting for `WorkOrigin`:  
+The length of the volume, or max distance from the emitter.
 
+***
+### `Speed`
+The working speed of the tool - a value of `1` equates to normal weld/grind speed, or one meter of voxel per pass.
