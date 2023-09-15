@@ -28,6 +28,7 @@
                 <Model BuildPercentUpperBound="0.66" File="Models\Cubes\Large\DrillConstruction_2.mwm" />
                 <Model BuildPercentUpperBound="1.00" File="Models\Cubes\Large\DrillConstruction_3.mwm" />
             </BuildProgressModels>
+
             <ToolValues>
                 <ToolType>Multi</ToolType>
                 <EffectShape>Sphere</EffectShape>
@@ -86,6 +87,7 @@
                     </Event>
                 </Events>
             </ToolValues>
+
             <BlockPairName>TestTool</BlockPairName>
             <MirroringY>Z</MirroringY>
             <MirroringZ>Y</MirroringZ>
