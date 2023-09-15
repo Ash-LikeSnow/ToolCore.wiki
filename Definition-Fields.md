@@ -8,4 +8,4 @@ Valid values: `Drill` - `Grind` - `GrindDrill` - `Weld` - `WeldDrill` - `WeldGri
 Shape of the area affected by the tool.
 
 Valid values: `Sphere` - `Cylinder` - `Cuboid` - `Line` - `Ray`
-Note: `Line` will hit everything along its path, `Ray` will only hit the first item in its path.
+* Note: `Line` will hit everything along its path, `Ray` will only hit the first item in its path.
