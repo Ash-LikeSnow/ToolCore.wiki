@@ -41,7 +41,7 @@ Required only for `Cuboid` shape: the dimensions of the volume.
 
 ***
 ### `Radius`
-Required only for `Sphere` and `Cylinder` shape: the radius of the volume.
+Required for `Sphere` and `Cylinder` shape, and for drills using `Line` and `Ray` shape: the radius of the volume.
 
 ***
 ### `Length`
