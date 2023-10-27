@@ -96,4 +96,4 @@ Note: if no Actions are specified, a `Primary` action will be created with all m
 ***
 ## `Event`  
 (Optional) Structure specifying animations and other effects tied to specific events. A maximum of one of these can be specified per event.  
-[See page on `Event` fields](https://github.com/Ash-LikeSnow/ToolCore/wiki/Event-Fields)
+[See page on Event fields](https://github.com/Ash-LikeSnow/ToolCore/wiki/Event-Fields)
