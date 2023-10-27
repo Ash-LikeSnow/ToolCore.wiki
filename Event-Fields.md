@@ -1,4 +1,4 @@
-### Trigger  
+## Trigger  
 (Attribute) Event to trigger the specified effects on.  
 Valid values:  
 `Functional` - tool becomes functional  
