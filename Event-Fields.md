@@ -34,3 +34,11 @@ Valid values: `Rotate` - `Linear` - `Hide` - `Unhide`
 (Required) This can be either the name of a specific particle effect to generate, or the SubtypeId of a Physical Material prefixed with `MaterialProperties/` (i.e. `MaterialProperties/ShipDrill`) to generate different particles depending on the material being affected, per the `ContactProperties` section of the `PhysicalMaterialDefinition`.  
 ### Location  
 (Required) Location to generate the particle effect at.  
+Valid values:  
+`Centre` - Particle is spawned relative to the centre of the tool.  
+`Emitter` - Particle is spawned relative to the specified dummy.  
+`Hit` - Particle is spawned relative to the tool's forward raycast hit point.  
+### Dummy  
+(Required if `Location` is `Emitter`) Name of the model dummy to spawn the particle relative to (if this is a subpart include the `subpart_`).  
+### Offset  
+(Optional) The vector by which to offset the particle effect from the location specified in `Location`.  
