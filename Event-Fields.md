@@ -26,3 +26,11 @@ Valid values: `Rotate` - `Linear` - `Hide` - `Unhide`
 (Optional) Speed in metres/s (to move) or degrees/s (to rotate) the subpart.  
 ### WindupTime  
 (Optional) Time in ticks to accelerate into the movement at the start of the animation (and out of it at the end).
+
+***
+## ParticleEffect
+(Optional) Specifies a particle effect to generate at a specified location. Any number of these can be specified.  
+### Name  
+(Required) This can be either the name of a specific particle effect to generate, or the SubtypeId of a Physical Material prefixed with `MaterialProperties/` (i.e. `MaterialProperties/ShipDrill`) to generate different particles depending on the material being affected, per the `ContactProperties` section of the `PhysicalMaterialDefinition`.  
+### Location  
+(Required) Location to generate the particle effect at.  
