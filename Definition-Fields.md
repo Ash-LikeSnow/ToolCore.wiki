@@ -50,4 +50,55 @@ The length of the volume, or max distance from the emitter.
 
 ***
 ### `Speed`
-The working speed of the tool - a value of `1` equates to normal weld/grind speed, or one meter of voxel per pass.
+(Optional) The working speed of the tool - a value of `1` equates to normal weld/grind speed, or one meter of voxel per pass.  
+Default value: `1`
+
+***
+### `HarvestRatio`  
+(Optional, for drills) Effectiveness of ore harvesting from voxels - 1 is 100%, 0 = 0% or no ore harvested.  
+Default value: `1`
+
+***
+### `UpdateInterval`  
+(Optional) Number of ticks between tool updates (60 ticks = 1 second). This is approximately 90 for vanilla drills and 20 for other vanilla tools.  
+Default value: `20`
+
+***
+### `IdlePower`  
+(Optional) Power draw in MW while the tool is enabled but not activated.  
+Default value: `0`
+
+***
+### `ActivePower`  
+(Optional) Power draw in MW while the tool is activated.  
+Default value: `1`  
+
+***
+### `AffectOwnGrid`  
+(Optional) Whether the tool should be able to affect its own grid.  
+Default value: `false`  
+
+***
+### `Turret`  
+(Optional) Whether the tool is a turret - **NOT YET IMPLEMENTED!**  
+Default value: `false`  
+
+***
+### `Debug`  
+(Optional) Whether debug display should be enabled for tools of this type - only recommended for development use.  
+Default value: `false`  
+
+***
+## `Action`  
+(Optional) Set of modifiers specific to a certain mouse function or UI selection. Up to two of these can be specified.  
+Attributes:  
+`Type` - which function to apply the modifiers to: `Primary` = left click, `Secondary` = right click  
+`SizeRatio` - how much to multiply the size of the effect volume when this function is active: 1 = no change  
+`SpeedRatio` - how much to multiply the speed of the tool by when this function is active: 1 = no change  
+`HarvestRatio` - how much to multiply the harvest ratio of the tool by when this function is active: 1 = no change  
+Note: if no Actions are specified, a `Primary` action will be created with all modifiers equal to 1.  
+
+***
+## `Event`  
+(Optional) Structure specifying animations and other effects tied to specific events. A maximum of one of these can be specified per event.  
+
