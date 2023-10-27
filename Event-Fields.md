@@ -16,7 +16,7 @@ Valid values:
 ## Animation  
 (Optional) Specifies an animation to trigger on a subpart. Any number of these can be specified.  
 ### Subpart  
-(Required) Name of the subpart to apply the animation to. (Do not include the `subpart_`.)  
+(Required) Name of the subpart to apply the animation to. (Do not include the `subpart_`)  
 ### Type  
 (Required) Type of animation to apply.  
 Valid values: `Rotate` - `Linear` - `Hide` - `Unhide`  
