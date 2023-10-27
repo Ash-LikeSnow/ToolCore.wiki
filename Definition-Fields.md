@@ -79,11 +79,6 @@ Default value: `1`
 Default value: `false`  
 
 ***
-### `Turret`  
-(Optional) Whether the tool is a turret - **NOT YET IMPLEMENTED!**  
-Default value: `false`  
-
-***
 ### `Debug`  
 (Optional) Whether debug display should be enabled for tools of this type - only recommended for development use.  
 Default value: `false`  
