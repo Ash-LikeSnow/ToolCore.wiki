@@ -31,61 +31,54 @@
 
             <ToolValues>
                 <ToolType>Multi</ToolType>
-                <EffectShape>Sphere</EffectShape>
+                <EffectShape>Cuboid</EffectShape>
                 <WorkOrder>InsideOut</WorkOrder>
-                <WorkOrigin>Hit</WorkOrigin>
+                <WorkOrigin>Emitter</WorkOrigin>
                 <Emitter>subpart_DrillHead</Emitter>
-                <Offset x="0" y="0" z="-5" />
-                <HalfExtent x="0" y="0" z="0" />
+                <Offset x="0" y="0" z="-15" />
+                <HalfExtent x="5" y="8" z="5" />
                 <Radius>3</Radius>
-                <Length>50</Length>
-                <Speed>0.25</Speed>
-                <Events>
-                    <Event>
-                        <Trigger>Firing</Trigger>
-                        <Animations>
-                            <Animation>
-                                <Subpart>DrillHead</Subpart>
-                                <AnimationType>Rotate</AnimationType>
-                                <Direction x="0" y="0" z="-1" />
-                                <Speed>720</Speed>
-                                <WindupTime>60</WindupTime>
-                            </Animation>
-                        </Animations>
-                        <Sound>
-                            <Name>ToolPlayDrillIdle</Name>
-                        </Sound>
-                    </Event>
-                    <Event>
-                        <Trigger>RayHit</Trigger>
-                        <ParticleEffects>
-                            <ParticleEffect>
-                                <Name>Smoke_DrillDust</Name>
-                                <Location>Hit</Location>
-                                <Dummy>subpart_DrillHead</Dummy>
-                                <Offset x="0" y="0" z="-4" />
-                                <Loop>true</Loop>
-                            </ParticleEffect>
-                        </ParticleEffects>
-                        <Beams>
-                            <Beam>
-                                <Start>subpart_DrillHead</Start>
-                                <End>Hit</End>
-                                <Material>WeaponLaser</Material>
-                                <Width>0.3</Width>
-                                <Color>
-                                    <X>225</X>
-                                    <Y>100</Y>
-                                    <Z>0</Z>
-                                    <W>800</W>
-                                </Color>
-                            </Beam>
-                        </Beams>
-                        <Sound>
-                            <Name>ToolShipDrillRock</Name>
-                        </Sound>
-                    </Event>
-                </Events>
+                <Length>10</Length>
+                <Speed>2</Speed>
+                <Debug>true</Debug>
+                <Action Type="Primary" SizeRatio="1" SpeedRatio="1" HarvestRatio="1" />
+                <Action Type="Secondary" SizeRatio="3" SpeedRatio="1" HarvestRatio="0" />
+                <Event Trigger="Firing">
+                    <Animation>
+                        <Subpart>DrillHead</Subpart>
+                        <AnimationType>Rotate</AnimationType>
+                        <Direction x="0" y="0" z="-1" />
+                        <Speed>720</Speed>
+                        <WindupTime>60</WindupTime>
+                    </Animation>
+                    <Sound>
+                        <Name>ToolPlayDrillIdle</Name>
+                    </Sound>
+                </Event>
+                <Event Trigger="RayHit">
+                    <ParticleEffect>
+                        <Name>MaterialProperties/ShipDrill</Name>
+                        <Location>Hit</Location>
+                        <Dummy>subpart_DrillHead</Dummy>
+                        <Offset x="0" y="0" z="-4" />
+                        <Loop>true</Loop>
+                    </ParticleEffect>
+                    <Beam>
+                        <Start>subpart_DrillHead</Start>
+                        <End>Hit</End>
+                        <Material>WeaponLaser</Material>
+                        <Width>0.3</Width>
+                        <Color>
+                            <X>225</X>
+                            <Y>100</Y>
+                            <Z>0</Z>
+                            <W>800</W>
+                        </Color>
+                    </Beam>
+                    <Sound>
+                        <Name>MaterialProperties/ShipDrill</Name>
+                    </Sound>
+                </Event>
             </ToolValues>
 
             <BlockPairName>TestTool</BlockPairName>
