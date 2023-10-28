@@ -42,3 +42,26 @@ Valid values:
 (Required if `Location` is `Emitter`) Name of the model dummy to spawn the particle relative to (if this is a subpart include the `subpart_`).  
 ### Offset  
 (Optional) The vector by which to offset the particle effect from the location specified in `Location`.  
+
+***
+## Beam  
+(Optional) Specifies a beam effect to be drawn between two points. Any number of these can be specified.  
+### Start  
+(Required) Name of the dummy to start the beam at.  
+### End  
+(Required) Either the name of a dummy to end the beam at, or `Hit` to have the beam end at the forward raycast hit point.  
+### Material  
+(Optional) Name of a transparent material to use for the beam.
+Default value: `WeaponLaser`  
+### Width  
+(Optional) Width of the beam in metres.  
+Default value: `0.5`  
+### Color 
+(Optional) RGBA colour value for the beam. RGB fields cap at 255, Alpha values above 255 increase brightness/bloom.  
+Default value: `255, 255, 255, 1000`  
+
+***
+## Sound  
+(Optional) Specifies a sound to play. Only one of these can be specified per event.  
+### Name  
+(Required) Either the name of a specific audio definition to play, or the SubtypeId of a Physical Material prefixed with `MaterialProperties/` (i.e. `MaterialProperties/ShipDrill`) to play different sounds depending on the material being affected, per the `ContactProperties` section of the `PhysicalMaterialDefinition`. 
