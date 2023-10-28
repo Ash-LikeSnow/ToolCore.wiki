@@ -15,8 +15,8 @@ Valid values:
 `Uniform` - All objects are worked on simultaneously  
 `InsideOut` - Objects nearest to the centre of the volume are worked on first  
 `OutsideIn` - Objects farthest from the centre of the volume are worked on first  
-`Forward` - Objects are worked on starting from the back of the volume and moving forward  
-`Backward` - Objects are worked on starting from the front of the volume and moving backward  
+`Forward` - Objects are worked on starting from the back of the volume and moving forward relative to the tool  
+`Backward` - Objects are worked on starting from the front of the volume and moving backward relative to the tool  
 
 ***
 ### `WorkOrigin`
