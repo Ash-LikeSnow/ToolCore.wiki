@@ -48,8 +48,14 @@ Valid values:
 (Optional) Specifies a beam effect to be drawn between two points. Any number of these can be specified.  
 ### Start  
 (Required) Name of the dummy to start the beam at.  
+### EndLocation  
+(Required) Location to end the beam at.  
+Valid values:  
+`Emitter` - End the beam at the specified `End` dummy.  
+`Forward` - Project the beam forward until it hits something or reaches the end of the tool's range.  
+`Hit` - End the beam at the forward raycast hit point.  
 ### End  
-(Required) Either the name of a dummy to end the beam at, or `Hit` to have the beam end at the forward raycast hit point.  
+(Optional) Name of the dummy to end the beam at if using `Emitter` `EndLocation`.  
 ### Material  
 (Optional) Name of a transparent material to use for the beam.
 Default value: `WeaponLaser`  
