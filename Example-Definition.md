@@ -31,14 +31,14 @@
 
             <ToolValues>
                 <ToolType>Multi</ToolType>
-                <EffectShape>Cuboid</EffectShape>
-                <WorkOrder>InsideOut</WorkOrder>
+                <EffectShape>Line</EffectShape>
+                <WorkOrder>Forward</WorkOrder>
                 <WorkOrigin>Emitter</WorkOrigin>
                 <Emitter>subpart_DrillHead</Emitter>
                 <Offset x="0" y="0" z="-15" />
                 <HalfExtent x="5" y="8" z="5" />
-                <Radius>3</Radius>
-                <Length>10</Length>
+                <Radius>5</Radius>
+                <Length>50</Length>
                 <Speed>2</Speed>
                 <Debug>true</Debug>
                 <Action Type="Primary" SizeRatio="1" SpeedRatio="1" HarvestRatio="1" />
@@ -51,21 +51,9 @@
                         <Speed>720</Speed>
                         <WindupTime>60</WindupTime>
                     </Animation>
-                    <Sound>
-                        <Name>ToolPlayDrillIdle</Name>
-                    </Sound>
-                </Event>
-                <Event Trigger="RayHit">
-                    <ParticleEffect>
-                        <Name>MaterialProperties/ShipDrill</Name>
-                        <Location>Hit</Location>
-                        <Dummy>subpart_DrillHead</Dummy>
-                        <Offset x="0" y="0" z="-4" />
-                        <Loop>true</Loop>
-                    </ParticleEffect>
                     <Beam>
                         <Start>subpart_DrillHead</Start>
-                        <End>Hit</End>
+                        <EndLocation>Forward</EndLocation>
                         <Material>WeaponLaser</Material>
                         <Width>0.3</Width>
                         <Color>
@@ -76,9 +64,24 @@
                         </Color>
                     </Beam>
                     <Sound>
+                        <Name>ToolPlayDrillIdle</Name>
+                    </Sound>
+                </Event>
+                <Event Trigger="RayHit">
+                    <ParticleEffect>
+                        <Name>MaterialProperties/ShipDrill</Name>
+                        <Location>Hit</Location>
+                        <Dummy>subpart_DrillHead</Dummy>
+                        <Offset x="0" y="0" z="-4" />
+                    </ParticleEffect>
+                    <Sound>
                         <Name>MaterialProperties/ShipDrill</Name>
                     </Sound>
                 </Event>
+                <MaterialSpecificModifiers>
+                    <Material Category="Sand" SpeedRatio="0.5" HarvestRatio="1.3"/>
+                    <Material Category="Soil" SpeedRatio="5" HarvestRatio="0.2"/>
+                </MaterialSpecificModifiers>
             </ToolValues>
 
             <BlockPairName>TestTool</BlockPairName>
@@ -89,12 +92,6 @@
             <DamageEffectName>Damage_HeavyMech_Damaged</DamageEffectName>
             <DamagedSound>ParticleHeavyMech</DamagedSound>
             <ResourceSinkGroup>Conveyors</ResourceSinkGroup>
-            <PowerInput>0.00025</PowerInput>
-            <InventorySize>
-                <X>1</X>
-                <Y>1</Y>
-                <Z>1</Z>
-            </InventorySize>
             <EmissiveColorPreset>Default</EmissiveColorPreset>
             <DamageEffectName>Damage_HeavyMech_Damaged</DamageEffectName>
             <DamagedSound>ParticleHeavyMech</DamagedSound>
