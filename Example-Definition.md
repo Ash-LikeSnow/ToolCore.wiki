@@ -35,7 +35,7 @@
                 <WorkOrder>Forward</WorkOrder>
                 <WorkOrigin>Emitter</WorkOrigin>
                 <Emitter>subpart_DrillHead</Emitter>
-                <Offset x="0" y="0" z="-15" />
+                <Offset x="0" y="0" z="-1" />
                 <HalfExtent x="5" y="8" z="5" />
                 <Radius>5</Radius>
                 <Length>50</Length>
