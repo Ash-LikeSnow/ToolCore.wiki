@@ -23,7 +23,7 @@ Valid values:
 The location the tool volume should be centred at.  
 Valid values:  
 `Centre` - The volume will be centred on the centre of the block  
-`Dummy` - The volume will be centred on the specified model dummy  
+`Emitter` - The volume will be centred on the specified model dummy  
 `Hit` - The volume will be centred on the first object hit directly in front of the tool  
 
 ***
