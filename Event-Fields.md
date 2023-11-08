@@ -24,6 +24,8 @@ Valid values: `Rotate` - `Linear` - `Hide` - `Unhide`
 (Required for `Rotate` and `Linear`) A 3D vector defining the axis to move the subpart along or rotate it around.  
 ### Speed  
 (Optional) Speed in metres/s (to move) or degrees/s (to rotate) the subpart.  
+### Duration  
+(Optional) Time in ticks to run the animation. If not preset or zero the animation will run indefinitely while the trigger is active.  
 ### WindupTime  
 (Optional) Time in ticks to accelerate into the movement at the start of the animation (and out of it at the end).
 
