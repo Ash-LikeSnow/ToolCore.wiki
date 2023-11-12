@@ -74,6 +74,11 @@ Default value: `0`
 Default value: `1`  
 
 ***
+### `DamageCharacters`
+(Optional) Whether the tool should damage characters in its effect volume.  
+Default value: `true`  
+
+***
 ### `AffectOwnGrid`  
 (Optional) Whether the tool should be able to affect its own grid.  
 Default value: `false`  
