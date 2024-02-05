@@ -59,6 +59,11 @@ Default value: `1`
 Default value: `1`
 
 ***
+### `WorkRate`  
+(Optional) Maximum number of blocks the tool can work on at once. 
+Default value: `int.MaxValue`
+
+***
 ### `UpdateInterval`  
 (Optional) Number of ticks between tool updates (60 ticks = 1 second). This is approximately 90 for vanilla drills and 20 for other vanilla tools.  
 Default value: `20`
