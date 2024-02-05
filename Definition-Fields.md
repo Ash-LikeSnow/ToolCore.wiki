@@ -60,7 +60,7 @@ Default value: `1`
 
 ***
 ### `WorkRate`  
-(Optional) Maximum number of blocks the tool can work on at once. 
+(Optional) Maximum number of blocks the tool can work on at once.  
 Default value: `int.MaxValue`
 
 ***
