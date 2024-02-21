@@ -84,6 +84,11 @@
                 </MaterialSpecificModifiers>
             </ToolValues>
 
+            <InventorySize>
+                <X>1</X>
+                <Y>1</Y>
+                <Z>1</Z>
+            </InventorySize>
             <BlockPairName>TestTool</BlockPairName>
             <MirroringY>Z</MirroringY>
             <MirroringZ>Y</MirroringZ>
