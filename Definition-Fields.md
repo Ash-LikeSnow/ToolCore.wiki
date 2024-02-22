@@ -89,6 +89,11 @@ Default value: `true`
 Default value: `false`  
 
 ***
+### `CacheBlocks`  
+(Optional) Whether previously worked on blocks should be cached and worked on until complete, regardless of whether they remain in the work area.  
+Default value: `false`  
+
+***
 ### `Debug`  
 (Optional) Whether debug display should be enabled for tools of this type - only recommended for development use.  
 Default value: `false`  
