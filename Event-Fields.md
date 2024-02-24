@@ -70,6 +70,9 @@ Default value: `WeaponLaser`
 ### Width  
 (Optional) Width of the beam in metres.  
 Default value: `0.5`  
+### Length  
+(Optional) Length of the beam in metres (only used if beam end location = `Forward`.  
+Default value: `0`  
 ### Color 
 (Optional) RGBA colour value for the beam. RGB fields cap at 255, Alpha values above 255 increase brightness/bloom.  
 Default value: `255, 255, 255, 1000`  
