@@ -1,3 +1,5 @@
+This is an example definition for a multi-tool with Weld, Grind, and Drill functionality. The Grind and Drill modes share the same definition, and so will have the same settings and animations. The Weld mode has a separate definition with different settings. Of course, this is only an example - you could create a tool that has only one definition, or three.
+
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <Definitions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
@@ -59,9 +61,9 @@
                         <Material>WeaponLaser</Material>
                         <Width>0.3</Width>
                         <Color>
-                            <X>69</X>
+                            <X>5</X>
                             <Y>10</Y>
-                            <Z>5</Z>
+                            <Z>69</Z>
                             <W>1</W>
                         </Color>
                     </Beam>
