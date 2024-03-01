@@ -31,18 +31,17 @@
                 <Model BuildPercentUpperBound="0.66" File="Models\Cubes\Large\DrillConstruction_2.mwm" />
                 <Model BuildPercentUpperBound="1.00" File="Models\Cubes\Large\DrillConstruction_3.mwm" />
             </BuildProgressModels>
-            
+
             <ToolValues Type="Weld">
                 <EffectShape>Line</EffectShape>
                 <WorkOrder>Forward</WorkOrder>
                 <WorkOrigin>Emitter</WorkOrigin>
                 <Emitter>subpart_DrillHead</Emitter>
                 <Offset x="0" y="0" z="-4" />
-                <HalfExtent x="5" y="8" z="5" />
-                <Radius>50</Radius>
                 <Length>50</Length>
                 <Speed>2.5</Speed>
-                <WorkRate>40</WorkRate>
+                <WorkRate>10</WorkRate>
+                <AffectOwnGrid>true</AffectOwnGrid>
                 <Debug>false</Debug>
                 <Action Type="Primary" SizeRatio="1" SpeedRatio="1" HarvestRatio="1" />
                 <Action Type="Secondary" SizeRatio="3" SpeedRatio="1" HarvestRatio="0" />
@@ -86,17 +85,17 @@
                     <Material Category="Soil" SpeedRatio="5" HarvestRatio="0.2"/>
                 </MaterialSpecificModifiers>
             </ToolValues>
+
             <ToolValues Type="Grind Drill">
                 <EffectShape>Line</EffectShape>
                 <WorkOrder>Forward</WorkOrder>
                 <WorkOrigin>Emitter</WorkOrigin>
                 <Emitter>subpart_DrillHead</Emitter>
                 <Offset x="0" y="0" z="-4" />
-                <HalfExtent x="5" y="8" z="5" />
-                <Radius>50</Radius>
+                <Radius>5</Radius>
                 <Length>50</Length>
-                <Speed>2.5</Speed>
-                <WorkRate>40</WorkRate>
+                <Speed>1</Speed>
+                <WorkRate>5</WorkRate>
                 <Debug>false</Debug>
                 <Action Type="Primary" SizeRatio="1" SpeedRatio="1" HarvestRatio="1" />
                 <Action Type="Secondary" SizeRatio="3" SpeedRatio="1" HarvestRatio="0" />
