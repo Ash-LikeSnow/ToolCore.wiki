@@ -13,12 +13,6 @@ Valid values:
 `RayHit` - tool raycast hit something directly in front of the tool  
 
 ***
-## Modes
-(Attribute) (Optional) What tool modes the specified effects should be triggered for.  
-Valid values: `Drill` `Grind` `GrindDrill` `Weld` `WeldDrill` `WeldGrind` `Multi`  
-Defaults to the tool's `ToolType` - i.e. all valid modes.  
-
-***
 ## Animation  
 (Optional) Specifies an animation to trigger on a subpart. Any number of these can be specified.  
 ### Subpart  
