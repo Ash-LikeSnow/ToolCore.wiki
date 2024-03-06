@@ -54,8 +54,8 @@ Valid values:
 (Required) Location to end the beam at.  
 Valid values:  
 `Emitter` - End the beam at the specified `End` dummy.  
-`Forward` - Project the beam forward until it hits something or reaches the end of the tool's range.  
-`Hit` - End the beam at the forward raycast hit point.  
+`Forward` - Project the beam forward until it reaches the end of the tool's range.  
+`Hit` - Project the beam forward until it hits something or reaches the end of the tool's range.  
 ### End  
 (Optional) Name of the dummy to end the beam at if using `Emitter` `EndLocation`.  
 ### Material  
