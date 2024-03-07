@@ -57,7 +57,7 @@ This is an example definition for a multi-tool with Weld, Grind, and Drill funct
                     </Animation>
                     <Beam>
                         <Start>subpart_DrillHead</Start>
-                        <EndLocation>Forward</EndLocation>
+                        <EndLocation>Hit</EndLocation>
                         <Material>WeaponLaser</Material>
                         <Width>0.3</Width>
                         <Color>
