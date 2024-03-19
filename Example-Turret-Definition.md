@@ -32,6 +32,7 @@
                 <Model BuildPercentUpperBound="0.66" File="Models\Cubes\Large\GatlingTurretConstruction_2.mwm" />
                 <Model BuildPercentUpperBound="1.00" File="Models\Cubes\Large\GatlingTurretConstruction_3.mwm" />
             </BuildProgressModels>
+
             <ToolValues Type="Weld Grind">
                 <EffectShape>Line</EffectShape>
                 <WorkOrder>Forward</WorkOrder>
@@ -46,7 +47,7 @@
                 <Debug>false</Debug>
                 <Action Type="Primary" SizeRatio="1" SpeedRatio="1" HarvestRatio="1" />
                 <Turret>
-                <TargetRadius>500</TargetRadius>
+                    <TargetRadius>500</TargetRadius>
                     <Subpart>
                         <Name>GatlingTurretBase1</Name>
                         <RotationAxis>Up</RotationAxis>
@@ -98,6 +99,7 @@
                     <Material Category="Soil" SpeedRatio="5" HarvestRatio="0.2"/>
                 </MaterialSpecificModifiers>
             </ToolValues>
+
             <BlockPairName>TestToolTurret</BlockPairName>
             <MirroringY>Z</MirroringY>
             <MirroringZ>Y</MirroringZ>
