@@ -11,7 +11,10 @@ Radius in metres of the turret targeting.
 Valid values: `Up` - `Forward` - `Right`  
 ### RotationSpeed  
 (Optional) Maximum rotation speed of the subpart in degrees per second.  
+Default value: `60`  
 ### MinRotation  
 (Optional) Minimum angle of rotation of the subpart from its rest position.  
+Default value: `-180`  
 ### MaxRotation  
 (Optional) Maximum angle of rotation of the subpart from its rest position.  
+Default value: `180`  
