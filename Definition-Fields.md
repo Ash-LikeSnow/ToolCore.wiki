@@ -85,7 +85,7 @@ Default value: `true`
 
 ***
 ### `PickUpFloatings`  
-(Optional) Whether the tool should pick up floating objects in the work area or destroy them. 
+(Optional) Whether the tool should pick up floating objects in the work area or destroy them.  
 Default value: `false`  
 
 ***
