@@ -84,6 +84,11 @@ Default value: `1`
 Default value: `true`  
 
 ***
+### `PickUpFloatings`  
+(Optional) Whether the tool should pick up floating objects in the work area or destroy them. 
+Default value: `false`  
+
+***
 ### `AffectOwnGrid`  
 (Optional) Whether the tool should be able to affect its own grid.  
 Default value: `false`  
