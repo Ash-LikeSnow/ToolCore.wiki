@@ -1,5 +1,9 @@
 ## TargetRadius
-Radius in metres of the turret targeting.  
+(Required) Radius in metres of the turret targeting.  
+
+## AimingTolerance
+(Optional) Maximum angle in degrees between the turret's orientation and the target vector that the turret will fire at.  
+Default value: `1`  
 
 ***
 ## Subpart  
