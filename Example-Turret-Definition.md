@@ -47,7 +47,8 @@
                 <Debug>false</Debug>
                 <Action Type="Primary" SizeRatio="1" SpeedRatio="1" HarvestRatio="1" />
                 <Turret>
-                    <TargetRadius>500</TargetRadius>
+                    <TargetRadius>50</TargetRadius>
+                    <AimingTolerance>2.5</AimingTolerance>
                     <Subpart>
                         <Name>GatlingTurretBase1</Name>
                         <RotationAxis>Up</RotationAxis>
@@ -57,6 +58,8 @@
                         <Name>GatlingTurretBase2</Name>
                         <RotationAxis>Right</RotationAxis>
                         <RotationSpeed>45</RotationSpeed>
+                        <MinRotation>-30</MinRotation>
+                        <MaxRotation>125</MaxRotation>
                     </Subpart>
                 </Turret>
                 <Event Trigger="Firing">
