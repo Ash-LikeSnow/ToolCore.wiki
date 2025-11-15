@@ -99,11 +99,6 @@ Default value: `false`
 Default value: `false`  
 
 ***
-### `ProjectorFastMode`  
-(Optional) Default of false will wait until projectors update to change transparency of buildable blocks.  If true, the tool will not wait for the transparency change and will try to check everything in the tool path to see if it can be built.  
-Default value: `false` 
-
-***
 ### `Debug`  
 (Optional) Whether debug display should be enabled for tools of this type - only recommended for development use.  
 Default value: `false`  
