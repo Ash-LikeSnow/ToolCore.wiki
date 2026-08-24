@@ -84,6 +84,21 @@ Default value: `1`
 Default value: `true`  
 
 ***
+### `NonFriendlyMult`
+(Optional, for grinder) Multiplier for grinding damage done to neutral or hostile grids  
+Default value: `0 (disabled)`  
+
+***
+### `NPCMult`
+(Optional, for grinder) Multiplier for grinding damage done to NPC owned grids (note if this is in use, NonFriendlyMult will not have any affect on grinding NPCs)  
+Default value: `0 (disabled)`  
+
+***
+### `GrindToWaste`
+(Optional, for grinder) If true, no components will be returned by grinding. 
+Default value: `false`  
+
+***
 ### `PickUpFloatings`  
 (Optional) Whether the tool should pick up floating objects in the work area or destroy them.  
 Default value: `false`  
